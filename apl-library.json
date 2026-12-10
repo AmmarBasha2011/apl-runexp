@@ -3,7 +3,7 @@
  "package": "runexp",
  "version": "1.0.0",
  "title": "مكتبة runexp للغة APL",
- "description": "مكتبة runexp للغة APL. كلمات عربية للغة APL تلف حزمة runexp.",
+ "description": "تشغيل التجارب عبر slurm وملفات الإعداد بأسماء عربية: الوسائط والبيئة.",
  "entry": "runexp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
